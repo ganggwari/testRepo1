@@ -6,6 +6,8 @@ import java.util.Scanner;
 
 import dto.StudentDto;
 
+// DAO 수정함!!
+
 // Data Access Object
 public class StudentDaoImpl implements StudentDao{
 	Scanner sc = new Scanner(System.in); // 데이터를 입력받든 수정을 하든 뭘 해야 하기 때문에 스캐너
